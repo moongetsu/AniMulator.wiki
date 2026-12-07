@@ -1,5 +1,3 @@
-# Controls
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/moongetsu/AniMulator/main/assets/controls.svg" width="640" alt="AniMulator Controls Layout"/>
 </p>
