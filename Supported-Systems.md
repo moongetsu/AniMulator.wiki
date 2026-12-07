@@ -1,5 +1,3 @@
-# Supported Systems
-
 AniMulator supports **13 retro consoles plus Adobe Flash (`.swf`)**. After Effects 2022 through 2026+ supports all systems out of the box, while After Effects 2020 includes built-in offline GBA and NES engines plus 1-click portable setup for 60fps PSP and Flash.
 
 | System | File Types | AE 2020 | AE 2022 - 2026+ | Notes |
