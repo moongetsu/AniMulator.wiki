@@ -1,4 +1,5 @@
 <div align="center">
+  <br>
   <a href="https://github.com/moongetsu/AniMulator/wiki">
     <img src="https://raw.githubusercontent.com/moongetsu/AniMulator/main/assets/animulator-logo-transparent.png" width="56" alt="AniMulator"/>
   </a>
