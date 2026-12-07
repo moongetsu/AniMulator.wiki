@@ -1,8 +1,14 @@
+# Frequently Asked Questions
+
 ### Does AniMulator come with console ROMs?
 No. You supply your own legally owned ROM files (`.gba`, `.nes`, `.iso`, etc.). If you want to play immediately with zero setup, open the **FLASH** tab and click **Browse Flash Archive** to play thousands of classic Flash games directly from the public Internet Archive.
 
 ### Will this slow down After Effects or my renders?
 No. When you are on the Library screen or the panel is closed, no emulator is running and resource usage is near zero. While you play, **Render Queue Watcher** monitors your active render and automatically pauses your game (with an optional 8-bit alert chime) the moment your render finishes.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/moongetsu/AniMulator/main/assets/workflow-editors.svg" width="680" alt="Render Watcher Workflow"/>
+</p>
 
 ### Why do I only see GBA and NES on After Effects 2020?
 After Effects 2020 uses an older built-in browser engine, so AniMulator automatically uses fast offline engines for GBA and NES. You can also enable **60fps PSP** and **Flash** on AE 2020 inside **Settings > System** with 1-click portable setup. After Effects 2022 - 2026+ supports all 13 systems out of the box.
