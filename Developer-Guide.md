@@ -1,14 +1,10 @@
+# Developer Guide
+
 ## Architecture
 
-```mermaid
-flowchart LR
-  AE["After Effects Panel (CEP 9-12)"] --> UI["AniMulator UI & Library"]
-  UI -->|"AE 2020"| LEG["Offline gbajs2 / jsnes"]
-  UI -->|"AE 2022+"| WASM["EmulatorJS & Ruffle Web (WASM)"]
-  UI -->|"Optional Native"| WIN["Win32 Docked PPSSPP / Ruffle Desktop"]
-  UI -->|"Flash Archive"| IA["Internet Archive API + Local Cache"]
-  AE <-->|"Render Watcher"| JSX["ExtendScript (main.jsx)"]
-```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/moongetsu/AniMulator/main/assets/architecture.svg" width="740" alt="AniMulator Architecture"/>
+</p>
 
 - **CEP Compatibility:** Targets `AEFT [17.0,99.9]` (CEP 9 - CEP 12). All panel JS/CSS is compatible with AE 2020 (Chromium 61 / Node 8.6.0) as well as AE 2022 - 2026+ (Chromium 88 - 99).
 - **Emulation Engines:**
