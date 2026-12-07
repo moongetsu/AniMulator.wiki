@@ -1,3 +1,5 @@
+# Controls
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/moongetsu/AniMulator/main/assets/controls.svg" width="640" alt="AniMulator Controls Layout"/>
 </p>
@@ -16,6 +18,12 @@
 
 ## Controllers &amp; Focus Tips
 
-- **Plug-and-Play Gamepads:** Connect any USB or Bluetooth controller (Xbox, PlayStation, Switch, or generic) and press any button. A **Pad** badge appears in the bottom status bar automatically.
+<p>
+  <img src="https://img.shields.io/badge/Controller-Xbox-27272a?style=flat-square&logo=xbox&logoColor=white&labelColor=09090b" alt="Xbox Controller"/>
+  <img src="https://img.shields.io/badge/Controller-PlayStation-27272a?style=flat-square&logo=playstation&logoColor=white&labelColor=09090b" alt="PlayStation Controller"/>
+  <img src="https://img.shields.io/badge/Controller-Switch-27272a?style=flat-square&logo=nintendoswitch&logoColor=white&labelColor=09090b" alt="Switch Controller"/>
+</p>
+
+- **Plug-and-Play Gamepads:** Connect any USB or Bluetooth controller and press any button. A **Pad** badge appears in the bottom status bar automatically.
 - **Focus Switching:** Click once inside the game viewport to send keyboard input to the game. Click anywhere in After Effects (timeline, comp, or another panel) to return keyboard focus to AE. With **Auto-Pause** enabled, your game pauses automatically the moment you click back into AE.
 - **Flash Controls:** When browsing the Flash Archive, AniMulator automatically detects and displays each game's controls in the Detail Inspector and the bottom keybind strip.
