@@ -1,5 +1,3 @@
-# Developer Guide
-
 ## Architecture
 
 <p align="center">
