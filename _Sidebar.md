@@ -11,7 +11,7 @@
 <summary><b>📖 User Guide</b></summary>
 
 * [[Home]]
-* [[Supported-Systems]]
+* [[Supported Systems|Supported-Systems]]
 * [[Controls]]
 * [[FAQ]]
 
@@ -20,7 +20,7 @@
 <details open>
 <summary><b>🛠️ Developer</b></summary>
 
-* [[Developer-Guide]]
+* [[Developer Guide|Developer-Guide]]
 
 </details>
 
